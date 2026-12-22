@@ -21,4 +21,4 @@ Show the UI change being discussed as one picture in the thread: options side by
 5. **Check it.** Preview at the default width and at 390. Look at both: every label, button, and value visible, nothing clipped, no console errors. Never claim a width works without seeing it.
 6. **Show it** with `html_render`. Outside T3 Code, write the page to a file and `open` it.
 
-Reply in under 60 words: the recommendation and anything the user must decide. The picture carries the rest, so do not narrate the process.
+Reply with only the recommendation and anything the user must decide. The picture carries the rest, so do not narrate the process.
