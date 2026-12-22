@@ -23,5 +23,5 @@ Do not edit files, switch branches, or run fixes during the retro. Fixes wait un
 
 Reply in this shape:
 - A small text picture of where the time or mistakes went, such as a timeline or a bar per cause.
-- At most five findings, most costly first, numbered, with no table: `1. <what happened, with its cost> → <the fix, naming the file or check>`
+- The findings worth fixing, most costly first, numbered, with no table: `1. <what happened, with its cost> → <the fix, naming the file or check>`
 - "Reply with the numbers to apply." When applying a fix to a skill or steering file, load `writing-for-agents` first.
