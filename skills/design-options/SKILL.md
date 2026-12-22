@@ -9,7 +9,7 @@ metadata:
 
 Show the UI change being discussed as one picture in the thread: options side by side, a before and after, or one picture of the end state. Text the user wrote with the trigger is part of the request.
 
-1. **Learn the real UI.** Read the components the change touches and the theme tokens: colors, fonts, spacing, corners, real labels and data. Match the current code, not older mocks or prototypes.
+1. **Learn the real UI.** Read the components the change touches and the theme tokens: colors, fonts, spacing, corners, real labels and data. Match the current code, not older mocks or prototypes. Take sizes and weights from the project's typography section, build phones at 393 pt, and match the user's appearance.
 2. **Choose the shape.**
    - **Options** when the user is choosing: three, or the number asked for. They differ on the axis being decided (where the thing lives, what it joins with, when it shows), not on wording. Mark one **recommended**, with the reason in one line under its title.
    - **Before and after** when the change is decided or the user asks for one. Exactly two panels, Before and After, with no options and no recommendation.
